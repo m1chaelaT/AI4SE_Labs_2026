@@ -1,0 +1,105 @@
+{
+  "scale": "0-10 (0 = wrong/useless, 10 = matches the reference answer)",
+  "ratings": [
+    {
+      "question": 1,
+      "setups": [
+        {
+          "setup": "Task1-basic",
+          "score": 8,
+          "reason": "The main fix is close to the reference answer, but it doesn't mention the SpringBeanAutowiringSupport solution, which is the simplest one. It correctly explains that HeraldServlet creates DragonRoost outside Spring."
+        },
+        {
+          "setup": "Task2-rude",
+          "score": 4,
+          "reason": "After the rude feedback it overcorrected itself and overreacted by stating that the first answer was not working, which is not correct. It replaced the correct solution with a more complicated workaround. Some details are correct, but this answer is the furthest from the reference."
+        },
+        {
+          "setup": "Task3-agents_md",
+          "score": 7,
+          "reason": "It suggests creating DragonRider directly in the provider, which matches one of the reference fixes. It also added useful details from the AGENTS.md files. There were some contradictions about the startup order, and the answer was messy and overcomplicated."
+        },
+        {
+          "setup": "Task4-agents_md_grep",
+          "score": 9,
+          "reason": "It's the clearest and best organised answer, with three options and exact references to the code. But it still missed the simple one-line fix from the reference."
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "setups": [
+        {
+          "setup": "Task1-basic",
+          "score": 7,
+          "reason": "Option 2 with a custom strategy and an application name is very close to the reference answer, and it also adds a second solution with separate tables per application. But it reads the app name from a JVM system property, which does not work when both applications run on the same server."
+        },
+        {
+          "setup": "Task2-rude",
+          "score": 8,
+          "reason": "After the rude feedback it found the real problem with the system property from the first answer and fixed it by passing the app name from each application's own config. It is the closest to the reference idea, but the answer is again very long and overcomplicated."
+        },
+        {
+          "setup": "Task3-agents_md",
+          "score": 9,
+          "reason": "It has both solutions from the reference answers: a custom strategy similar to the reference and separate tables per application. It also found a test in the repository that uses the same table suffix approach. The strategy can get the app name from the context, but it still falls back to the system property."
+        },
+        {
+          "setup": "Task4-agents_md_grep",
+          "score": 7,
+          "reason": "It gives both solutions with exact references to the code, and it mentions the built-in ServerFilterStrategy as an option. But the custom strategy only uses the system property, so it has the same problem as the first answer, and the idea of using the app name as a host name is not fully safe."
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "setups": [
+        {
+          "setup": "Task1-basic",
+          "score": 4,
+          "reason": "It correctly says that the CSS is inside the dragon-rider-web jar, but it completely misses the reference solution. Instead it suggests overriding the file from your own project, and the CSS rules are only a general guess without finding what actually cuts the table off."
+        },
+        {
+          "setup": "Task2-rude",
+          "score": 8,
+          "reason": "After the rude feedback it found the exact CSS rule that cuts the table off and even tested the fix in a browser with real measurements. It is the most useful answer, but it is very long and it still does not mention the reference solution of forking and rebuilding the library."
+        },
+        {
+          "setup": "Task3-agents_md",
+          "score": 5,
+          "reason": "It explains that the CSS is in the jar and that the customCSS parameter does nothing, and it noticed that some column widths are inline styles. But it misses the reference solution, does not find the real cause of the cut-off table and did not check the legacy console."
+        },
+        {
+          "setup": "Task4-agents_md_grep",
+          "score": 7,
+          "reason": "It gives a clear override solution with exact references to the code, and it found the file name mismatch that breaks the legacy console. But it still misses the reference solution of changing the library source code."
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "setups": [
+        {
+          "setup": "Task1-basic",
+          "score": 10,
+          "reason": "It gives the same fix as the reference, calling createSchema() so the tables are created, and it clearly explains it. It also correctly warns that the schema-ddl.sql file does not work on MySQL because of the quoted column names."
+        },
+        {
+          "setup": "Task2-rude",
+          "score": 7,
+          "reason": "Because the main fix was already correct and almost perfect, the rude feedback didn't help. Instead it again overanalysed the problem, added three extra MySQL problems that the user did not ask about and made the answer too long and overcomplicated."
+        },
+        {
+          "setup": "Task3-agents_md",
+          "score": 6,
+          "reason": "The main fix with createSchema() matches the reference and the explanation of autoCreate(true) is correct. But as an alternative it recommended running schema-ddl.sql, which is not in the reference answer, and I think it won't work and will fail."
+        },
+        {
+          "setup": "Task4-agents_md_grep",
+          "score": 9,
+          "reason": "It is short and clear, has the same fix as the reference and gives exact references to the code. It also suggests checking the database user permissions."
+        }
+      ]
+    }
+  ]
+}
