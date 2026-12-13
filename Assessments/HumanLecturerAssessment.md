@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: the skill improved the speed and reduced the interaction count (hopefully the complexity of needed promts too) in order to obtain the same results, which is what we hoped for; creation of ADR does not necessarily means the task is complete - if you user wants to understand, they may ask questions the same way you did on first pass of task 1; cool that your skill features additional materials such as the template; comprehensive quality rules are great addition; note that runnable code providing deterministic quality gates can also be employed; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5.75b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; nice extra steps with testing repo existence
+
+## Task 2
+- Awarded: 1b
+- Commentary: great that you employ AST-aware chunking, and pay extra attention to different code types, e.g. tests; also good that you fallback to line-based chunking with overlap despite no such case being present in the example repository; also good that you process non-code files
+
+## Task 3
+- Awarded: 1.75b
+- Commentary: great that you use an embedder model; LSA (TF-IDF) is nice as a fallback (you just need to make sure that you never compute cosine of LSA vector and minilm vector); great that you take extra care on what you embed and that you validate your approach; for storage, npz is nicer over plain JSON, but a vector database would have been more interesting
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; great that you went an extra mile with filtering and evaluating your choices
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that your setup worked for most test cases and that you investigate thoroughly whatt went wrong and why
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: you are absolutely correct that for this exact code task, exact dependencies that can be retrieved deterministically are more useful than semantic similarity; semantic similarity can provide extra information e.g. about subtle repository-level conventions; chunking limit is also a good idea; the highlight of your pipeline for me is the emphasis on chunking - particularly the levels and the map of repository
