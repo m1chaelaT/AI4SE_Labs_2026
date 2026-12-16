@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: you are absolutely correct that for this exact code task, exact dependencies that can be retrieved deterministically are more useful than semantic similarity; semantic similarity can provide extra information e.g. about subtle repository-level conventions; chunking limit is also a good idea; the highlight of your pipeline for me is the emphasis on chunking - particularly the levels and the map of repository
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: task 1 - all options are valid, cool that you review all of them; task 2 - great, note that skills can also be invoked as slash commands; task 4 - I would accept output styles and custom agents for this, but I also found https://github.com/anthropics/claude-code/issues/27359 but perhaps overkill for this lab; task 10 - you seem to have nice order in things, when you create a plan, do you also enable some (partially) autonomous comparison of options before they are presented to you - e.g. via ToT or subagents? also, do you persist the plan (as a plan file, e.g. in KiloCode there is Planner agents for this) before you actually have it executed (it may enable to re-execute from scratch based on original plan in case something goes wrong)? also if you like to explore options very carefully - try looking up 'skeptical engineer' as agent, it might help you complement/reflex more if that is your kind of thing
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
