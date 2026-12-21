@@ -123,3 +123,22 @@
 
 ## Task 10 - Bonus: typical LLM workflow
 - Awarded: 1b
+
+# Week 09 Large Repository
+- Awarded: 5b out of 5b
+- Commentary: nice that you also provide reasoning to your scores; I second that you include basic's cost in rude's cost, as rude is a correctional mechanism for basic; notice that where basic failed (Q3), rude improved quality greatly (althought we'd need to compare polite vs. rude correction to see if it was the correction or the rude part that contributed to the improvement); including costs of the agents.md's creation in the costs of answer generation is more questionable - in context of answering single question, it is correct; but the use case is usually that you expext to work intensively with the repository - with each more task/question, the creation cost is split among the more, so at some point it becomes negligible (think of it as comparing compiled vs. interpreted code - would you include time it took to perform compilation in time it took to execute it, since you compile once, and then execute as many times as you want); also cool that you include a diagram - my recommendation is to sprinkle small symbols (patterns) to each bar and corresponding legend to enable colorblind to distinguish them more easily, also add label to x axis (same way you did for y axis), and instead of (or in addition to) the average bars, violin plot would have been nice (of course, not that much sense when we only have 4 numbers to plot); to the rude mostly helps when your agent jams and refuses to respect some rules or constraints (recently, mine refused to stop trying to access external directories despite repeated instructions not to until I wrote 'F*ck!!!'); the experiment's size/relevance is limited, the assignment was trying to be mindful of your tokens, hopefully you will keep these approaches in mind in future
+
+## Task 1 - Basic
+- Awarded: 1b
+
+## Task 2 - Rude
+- Awarded: 1b
+
+## Task 3 - Hierarchic Agents.md
+- Awarded: 1b
+
+## Task 4 - Hierarchic Agents.md + Grep
+- Awarded: 1b
+
+## Task 5 - Comparison
+- Awarded: 1b
